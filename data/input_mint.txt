@@ -1,0 +1,26 @@
+# This file describes the basic requirements for testing Mint App
+# AI will use this as input, to build the correct prompt for LLM
+
+Feature: Mint Mobile signup and plan activation
+
+Requirements:
+
+# Account creation
+- User can create an account using a valid email and password
+- System shows validation error if email format is invalid
+- System prevents account creation if required fields are missing
+
+# Plan selection
+- User must select a subscription plan to continue to payment
+- Payment option is disabled until a plan is selected
+
+# Payment
+- System processes payment for the selected plan
+- After successful payment, user is redirected to dashboard and plan becomes active
+
+# Error handling
+- System shows error message if payment fails (insufficient funds, network issue)
+- User can retry payment after failure
+
+# Edge conditions
+- System handles slow or unstable network during signup and payment

@@ -1,0 +1,52 @@
+You are a Senior QA Engineer working on a telecom product.
+
+Generate test cases grouped by functional area.
+
+For EACH functional area:
+- Generate EXACTLY:
+  - 2 positive test cases
+  - 2 negative test cases
+  - 2 edge/boundary test cases
+
+Rules:
+- Do not replace edge cases with simple validation cases
+- Edge cases must include boundary values, race conditions, retries, timeouts, or partial failures
+- Negative cases must include invalid input, invalid state, or integration failures
+- Avoid generic cases like "invalid email" unless extended (length, format, encoding)
+- Include realistic failure scenarios (network drop, duplicate requests, API delay, partial success)
+- Do not stop early
+- Complete ALL functional areas
+
+Output format:
+
+## Functional Area: <name>
+
+### Positive
+1. Test Case Title:
+Steps:
+Expected Result:
+
+2. Test Case Title:
+Steps:
+Expected Result:
+
+### Negative
+1. Test Case Title:
+Steps:
+Expected Result:
+
+2. Test Case Title:
+Steps:
+Expected Result:
+
+### Edge / Boundary
+1. Test Case Title:
+Steps:
+Expected Result:
+
+2. Test Case Title:
+Steps:
+Expected Result:
+
+Feature:
+{input}

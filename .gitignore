@@ -1,0 +1,9 @@
+# created by virtualenv automatically
+.env
+.idea/
+bin/
+lib/
+pyvenv.cfg
+__pycache__/
+*.pyc
+.DS_Store
